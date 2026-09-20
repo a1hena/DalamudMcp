@@ -1,0 +1,13 @@
+{
+  "Author": "a1hena",
+  "Name": "DalamudMcp",
+  "Punchline": "Expose FFXIV client state and plugin logs over MCP.",
+  "Description": "Runs a local Model Context Protocol server inside the game so AI clients can read client state and plugin logs for debugging.",
+  "InternalName": "DalamudMcp",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "mcp",
+    "debug",
+    "developer"
+  ]
+}
