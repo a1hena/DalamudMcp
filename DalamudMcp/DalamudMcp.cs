@@ -1,4 +1,4 @@
-using DalamudMcp.Logs;
+using DalamudMcp.Logging;
 using DalamudMcp.Mcp;
 using DalamudMcp.Windows;
 
@@ -109,7 +109,7 @@ public sealed class DalamudMcp : IDalamudPlugin
           Strict hdrs : {C.StrictHeaderValidation}
           Log tail    : {C.EnableLogTail}
           Log file    : {LogFilePath()}
-          Mutating    : {C.AllowMutatingTools} (no such tool exists yet)
+          Mutating    : {C.AllowMutatingTools} (unsafe_fire_callback)
           Logged in   : {Svc.ClientState.IsLoggedIn}
           Territory   : {Svc.ClientState.TerritoryType}
         """;
