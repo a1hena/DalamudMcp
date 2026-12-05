@@ -1,0 +1,16 @@
+name: release
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  release:
+    uses: a1hena/dalamud-plugin-workflows/.github/workflows/release.yaml@v1
+    permissions:
+      contents: write
+    with:
+      plugin-name: DalamudMcp
+    secrets:
+      PLUGIN_SERVER_API_KEY: ${{ secrets.PLUGIN_SERVER_API_KEY }}
