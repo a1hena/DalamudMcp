@@ -4,6 +4,7 @@
   "Punchline": "Expose FFXIV client state and plugin logs over MCP.",
   "Description": "Runs a local Model Context Protocol server inside the game so AI clients can read client state and plugin logs for debugging.",
   "InternalName": "DalamudMcp",
+  "RepoUrl": "https://github.com/a1hena/DalamudMcp",
   "ApplicableVersion": "any",
   "Tags": [
     "mcp",
