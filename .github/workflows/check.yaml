@@ -1,0 +1,11 @@
+name: check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    uses: a1hena/dalamud-plugin-workflows/.github/workflows/check.yaml@v1
+    with:
+      plugin-name: DalamudMcp
